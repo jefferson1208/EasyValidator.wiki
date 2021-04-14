@@ -2,7 +2,7 @@
 
 O EasyValidator implementa o padrão de notificações, facilitando o rastreamento e a manipulação das notificações.
 
-O que tem neste pacote?
+# O que tem neste pacote?
 
 **Notificações**
 
