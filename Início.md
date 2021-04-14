@@ -1,4 +1,4 @@
-**O que é o EasyValidator?**
+# **O que é o EasyValidator?**
 
 O EasyValidator implementa o padrão de notificações, facilitando o rastreamento e a manipulação das notificações.
 
