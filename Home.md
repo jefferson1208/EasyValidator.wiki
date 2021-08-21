@@ -9,7 +9,7 @@ O EasyValidator implementa o padrão de notificações, facilitando o rastreamen
 Você pode acompanhar tudo o que aconteceu na sua classe. Basta herdar de Notify e você já poderá adicionar erros (AddErrors, AddError),
 além de verificar se sua classe está válida (IsValid).
 
-**Desenho por Contratos**
+**Design by Contract**
 
 Você pode usar a classe **EasyValidatorContract** para especificar que alguma propriedade é obrigatória, tem um determinado comprimento ou
 comparar valores, além de ser capaz de validar um cpf, cnpj, cnh, cep, etc. Se alguma validação falhar, um erro será adicionado automaticamente à sua 
