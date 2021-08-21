@@ -7,7 +7,7 @@ O EasyValidator implementa o padrão de notificações, facilitando o rastreamen
 **Notificações**
 
 Você pode acompanhar tudo o que aconteceu na sua classe. Basta herdar de Notify e você já poderá adicionar erros (AddErrors, AddError),
-além de verificar se sua classe está válida (IsValid, IsInvalid).
+além de verificar se sua classe está válida (IsValid).
 
 **Desenho por Contratos**
 
